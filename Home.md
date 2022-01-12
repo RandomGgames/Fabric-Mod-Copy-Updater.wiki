@@ -24,4 +24,3 @@ disable_instead_of_delete = True
 directories = ["C:/Users/RandomGgames/AppData/Roaming/.minecraft/1.17/mods", "C:/Users/RandomGgames/AppData/Roaming/.minecraft/1.17 mod testing/mods", "C:/Users/RandomGgames/Documents/Minecraft Servers/fabric/1.17/Creative with friends/mods", "C:/Users/RandomGgames/Documents/Minecraft Servers/fabric/1.17/Friends Survival/mods"]
 disable_instead_of_delete = True
 ```
-Note: Anywhere I use ... above for directories, I am just not sharing my folder structure info/my pc info, but it is necessary when you do it.
