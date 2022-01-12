@@ -1,4 +1,4 @@
-# Config Default
+## Config Default
 This python script will auto-generate a 'mod updater.ini' file which by default contains:
 
 ```ini
@@ -14,7 +14,7 @@ disable_instead_of_delete = False
 ```disable_instead_of_delete``` - booleen option for creating a folder in the mods folders in directories and moving outdated mods into it instead of deleting them into the system's recyling bin.
 
 
-# Config Example:
+## Config Example:
 ```ini
 [1.18.1]
 directories = [".../.minecraft/1.18/mods", ".../.minecraft/1.18 Modded/mods", ".../fabric servers/1.18/Server 1/mods", ".../fabric servers/1.18/Server 2/mods"]
