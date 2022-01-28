@@ -2,25 +2,21 @@
 This python script will auto-generate a 'mod updater.ini' file which by default contains:
 
 ```ini
-[1.18.1]
-directories = []
-disable_instead_of_delete = False
+[1.18 Mods]
+updated_mods_directory = 
+mods_to_update_directories = 
 ```
 
-```[1.18.1]``` - This is the name of a section. It is mainly used to separate minecraft instance versions, though multiple can be made (just not with the exact same name) however you'd like to separate different types at your convenience.
+```[1.18 Mods]``` - This is the name of a section. It is mainly used to separate minecraft instance versions, though multiple can be made (just not with the exact same name) however you'd like to separate different types at your convenience.
 
-```directories``` - A list of directories (given as strings) which point to the folder where mods are contained. (Relative folder paths compared to the script can be used, but I suggest exact paths. Also make sure not to use \ between directories, use / instead. See below for an example.)
+```updated_mods_directory ``` - This is the main folder that the script will attempt to copy mods from.
 
-```disable_instead_of_delete``` - Boolean option. When set to False, old mod versions will be moved to the recycling bin/trash. When set to True, a folder named 'DISABLED' will be generated as needed for each directory set above, and instead of old mods being deleted, they are moved into the generated folder. 
+```mods_to_update_directories ``` - This is a list of mod folders (separated by commas) that the script will scan the mods in, attempting to replace them with ones in the updated_mods_directory if the mod names are different.
 
 
 ## Example Config:
 ```ini
-[1.18.1]
-directories = ["C:/Users/RandomGgames/AppData/Roaming/.minecraft/1.18/mods", "C:/Users/RandomGgames/AppData/Roaming/.minecraft/1.18 Modded/mods", "C:/Users/RandomGgames/Documents/Minecraft Servers/fabric/1.18/New Survival/mods", "C:/Users/RandomGgames/Documents/Minecraft Servers/fabric/1.18/Creative World/mods"]
-disable_instead_of_delete = True
-
-[1.17]
-directories = ["C:/Users/RandomGgames/AppData/Roaming/.minecraft/1.17/mods", "C:/Users/RandomGgames/AppData/Roaming/.minecraft/1.17 mod testing/mods", "C:/Users/RandomGgames/Documents/Minecraft Servers/fabric/1.17/Creative with friends/mods", "C:/Users/RandomGgames/Documents/Minecraft Servers/fabric/1.17/Friends Survival/mods"]
-disable_instead_of_delete = True
+[1.18 Mods]
+updated_mods_directory = D:\Minecraft\Mods\1.18
+mods_to_update_directories = C:\Users\randomggames\AppData\Roaming\.minecraft\1.18\mods, C:\Users\randomggames\AppData\Roaming\.minecraft\1.18 Modded\mods, D:\Minecraft\Servers\Fabric\1.18\Private Survival, D:\Minecraft\Servers\Fabric\1.18\Friends Creative
 ```
